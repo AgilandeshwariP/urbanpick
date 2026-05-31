@@ -1,0 +1,14 @@
+* {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* வெப்சைட் முழுவதற்கும், குறிப்பாக Headings-க்கும் Font மாற்றுதல் */
+*, body, h1, h2, h3, h4, h5, h6, p, span, div, a, button {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+}
